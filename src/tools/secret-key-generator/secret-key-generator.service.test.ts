@@ -21,4 +21,9 @@ describe('secret key generator', () => {
     expect(encodeKey(bytes, 'Base64')).toBe('AA+//w==');
     expect(encodeKey(bytes, 'Base64URL')).toBe('AA-__w');
   });
+
+  it('removes one padding character and preserves unpadded Base64URL values', () => {
+    expect(encodeKey(new Uint8Array([255, 255]), 'Base64URL')).toBe('__8');
+    expect(encodeKey(new Uint8Array([255, 255, 255]), 'Base64URL')).toBe('____');
+  });
 });

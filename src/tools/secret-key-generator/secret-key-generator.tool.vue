@@ -6,7 +6,6 @@ import { useCopy } from '@/composable/copy';
 const { t } = useI18n();
 const bits = ref<typeof sizes[number]>(256);
 const encoding = ref<typeof encodings[number]>('Hex');
-const docker = ref(false);
 const bytes = shallowRef(generateKey(bits.value));
 
 function regenerate() {
@@ -15,7 +14,7 @@ function regenerate() {
 
 watch(bits, regenerate);
 
-const output = computed(() => (docker.value ? 'SECRET_KEY=' : '') + encodeKey(bytes.value, encoding.value));
+const output = computed(() => encodeKey(bytes.value, encoding.value));
 const { copy } = useCopy({ source: output, text: t('tools.secret-key-generator.copied') });
 </script>
 
@@ -35,9 +34,6 @@ const { copy } = useCopy({ source: output, text: t('tools.secret-key-generator.c
         </n-radio-button>
       </n-radio-group>
     </n-form-item>
-    <n-checkbox v-model:checked="docker" mb-4>
-      Docker .env (SECRET_KEY=…)
-    </n-checkbox>
     <c-input-text :value="output" readonly autosize multiline />
     <div mt-5 flex flex-wrap justify-center gap-3>
       <c-button @click="copy()">

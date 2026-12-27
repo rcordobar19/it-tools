@@ -18,13 +18,12 @@ test('formats and copies the same secret until a new key is requested', async ({
   await page.getByText('Base64URL', { exact: true }).click();
   await expect(output).toHaveValue(bytes.toString('base64url'));
   await page.getByText('Hex', { exact: true }).click();
-  await page.getByText('Docker .env').click();
-  await expect(output).toHaveValue(`SECRET_KEY=${hex}`);
+  await expect(output).toHaveValue(hex);
   await page.getByRole('button', { name: 'Copy', exact: true }).click();
-  await expect(page.locator('body')).toHaveAttribute('data-copied', `SECRET_KEY=${hex}`);
+  await expect(page.locator('body')).toHaveAttribute('data-copied', hex);
 
   await page.getByRole('button', { name: 'Generate new key' }).click();
-  await expect(output).not.toHaveValue(`SECRET_KEY=${hex}`);
+  await expect(output).not.toHaveValue(hex);
   await page.getByText('512', { exact: true }).click();
-  await expect(output).toHaveValue(/^SECRET_KEY=[a-f0-9]{128}$/);
+  await expect(output).toHaveValue(/^[a-f0-9]{128}$/);
 });
