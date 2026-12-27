@@ -58,6 +58,15 @@ toolCard:
 search:
   label: Search
 tools:
+  secret-key-generator:
+    title: Secret key generator
+    description: Generate a cryptographically secure random key locally in your browser.
+    size: Key size (bits)
+    encoding: Encoding
+    copy: Copy
+    generate: Generate new key
+    copied: Key copied to clipboard
+
   categories:
     favorite-tools: 'Your favorite tools'
     crypto: Crypto

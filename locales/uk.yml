@@ -58,6 +58,15 @@ toolCard:
 search:
   label: Пошук
 tools:
+  secret-key-generator:
+    title: Генератор секретних ключів
+    description: Створіть криптографічно стійкий випадковий ключ у браузері.
+    size: Довжина ключа (біти)
+    encoding: Кодування
+    copy: Копіювати
+    generate: Створити новий ключ
+    copied: Ключ скопійовано в буфер обміну
+
   categories:
     favorite-tools: 'Ваші улюблені інструменти'
     crypto: Крипта

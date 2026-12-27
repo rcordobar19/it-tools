@@ -58,6 +58,15 @@ toolCard:
 search:
   label: 'Pesquisar'
 tools:
+  secret-key-generator:
+    title: Gerador de chaves secretas
+    description: Gere uma chave aleatória criptograficamente segura no navegador.
+    size: Tamanho da chave (bits)
+    encoding: Codificação
+    copy: Copiar
+    generate: Gerar nova chave
+    copied: Chave copiada para a área de transferência
+
   categories:
     favorite-tools: 'Suas ferramentas favoritas'
     crypto: 'Cripto'

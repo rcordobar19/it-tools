@@ -58,6 +58,15 @@ toolCard:
 search:
   label: Søk
 tools:
+  secret-key-generator:
+    title: Generator for hemmelige nøkler
+    description: Lag en kryptografisk sikker tilfeldig nøkkel i nettleseren.
+    size: Nøkkellengde (bit)
+    encoding: Koding
+    copy: Kopier
+    generate: Lag ny nøkkel
+    copied: Nøkkelen er kopiert til utklippstavlen
+
   categories:
     favorite-tools: 'Dine favoritt verktøy'
     crypto: Krypto

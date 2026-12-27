@@ -80,6 +80,15 @@ toolCard:
 search:
   label: Suche
 tools:
+  secret-key-generator:
+    title: Geheimschlüsselgenerator
+    description: Erzeuge einen kryptografisch sicheren Zufallsschlüssel direkt im Browser.
+    size: Schlüssellänge (Bit)
+    encoding: Kodierung
+    copy: Kopieren
+    generate: Neuen Schlüssel erzeugen
+    copied: Schlüssel in die Zwischenablage kopiert
+
   categories:
     favorite-tools: Deine Lieblingstools
     crypto: Krypto

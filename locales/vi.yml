@@ -58,6 +58,15 @@ toolCard:
 search:
   label: Tìm kiếm
 tools:
+  secret-key-generator:
+    title: Trình tạo khóa bí mật
+    description: Tạo khóa ngẫu nhiên an toàn về mặt mật mã ngay trong trình duyệt.
+    size: Độ dài khóa (bit)
+    encoding: Mã hóa
+    copy: Sao chép
+    generate: Tạo khóa mới
+    copied: Đã sao chép khóa vào bộ nhớ tạm
+
   categories:
     favorite-tools: 'Công cụ yêu thích của bạn'
     crypto: Mã hóa

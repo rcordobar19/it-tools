@@ -58,6 +58,15 @@ toolCard:
 search:
   label: '搜索'
 tools:
+  secret-key-generator:
+    title: 密钥生成器
+    description: 在浏览器中本地生成符合密码学安全要求的随机密钥。
+    size: 密钥长度（位）
+    encoding: 编码
+    copy: 复制
+    generate: 生成新密钥
+    copied: 密钥已复制到剪贴板
+
   categories:
     favorite-tools: '我的收藏'
     crypto: '加密'
